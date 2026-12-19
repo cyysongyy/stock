@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-19T01:02:03.754Z",
+  "asOf": "2026-12-19T01:02:03.754Z",
+  "status": "ok",
+  "expectedUSClose": "2026-12-18",
+  "score": 0,
+  "level": {
+    "id": "normal",
+    "label": "正常",
+    "rank": 0
+  },
+  "thresholds": [
+    {
+      "id": "watch",
+      "label": "注意",
+      "minScore": 25
+    },
+    {
+      "id": "warn",
+      "label": "警戒",
+      "minScore": 50
+    },
+    {
+      "id": "danger",
+      "label": "危險",
+      "minScore": 75
+    }
+  ],
+  "triggered": [],
+  "skipped": [],
+  "coverage": 1,
+  "taiex": {
+    "expected": 0.87,
+    "low": -1.91,
+    "high": 3.65,
+    "us": 1.01,
+    "asia": 0.58,
+    "basis": "美股 60%／亞股 30%，區間取加權指數近 10 日波動"
+  },
+  "factors": {
+    "^IXIC": {
+      "name": "那斯達克",
+      "group": "us",
+      "last": 24888.1796875,
+      "chg1d": 1.916447814835515,
+      "chg5d": 5.512213427201839,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^DJI": {
+      "name": "道瓊",
+      "group": "us",
+      "last": 49574.62890625,
+      "chg1d": 1.2268600311550582,
+      "chg5d": 1.1853521561566245,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^GSPC": {
+      "name": "S&P 500",
+      "group": "us",
+      "last": 7301.330078125,
+      "chg1d": 1.4552702532805442,
+      "chg5d": 3.3279719968522996,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^SOX": {
+      "name": "費城半導體",
+      "group": "us",
+      "last": 10194.412109375,
+      "chg1d": 0.14127498201087052,
+      "chg5d": 11.197537076575854,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^VIX": {
+      "name": "VIX 恐慌指數",
+      "group": "us",
+      "last": 17.389999389648438,
+      "chg1d": -14.671245801001762,
+      "chg5d": -25.204303700436824,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^TNX": {
+      "name": "美國 10 年債殖利率",
+      "group": "macro",
+      "last": 4.979000091552734,
+      "chg1d": 0.16093133554782985,
+      "chg5d": 1.9660085311178976,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "NVDA": {
+      "name": "輝達",
+      "group": "us",
+      "last": 141.22,
+      "chg1d": 2.5041704438915273,
+      "chg5d": 10.734730143293586,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "TSM": {
+      "name": "台積電 ADR",
+      "group": "us",
+      "last": 355.06,
+      "chg1d": -0.5629168742794086,
+      "chg5d": 7.278604915988374,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "DX-Y.NYB": {
+      "name": "美元指數",
+      "group": "macro",
+      "last": 106.44100189208984,
+      "chg1d": 0.36869290813806377,
+      "chg5d": 0.882380567727886,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "TWD=X": {
+      "name": "美元/台幣",
+      "group": "macro",
+      "last": 33.071,
+      "chg1d": -0.08429235244180476,
+      "chg5d": 0.08049999128415543,
+      "date": "2026-12-19",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "ES=F": {
+      "name": "S&P 500 期貨",
+      "group": "macro",
+      "last": 7373,
+      "chg1d": 2.456140350877193,
+      "chg5d": 4.304155614500442,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "NQ=F": {
+      "name": "那斯達克期貨",
+      "group": "macro",
+      "last": 28126,
+      "chg1d": 2.7030481180906127,
+      "chg5d": 6.851552854022225,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^N225": {
+      "name": "日經 225",
+      "group": "asia",
+      "last": 60482.35,
+      "chg1d": 1.19865731473666,
+      "chg5d": 5.068636192756235,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "CL=F": {
+      "name": "原油期貨",
+      "group": "macro",
+      "last": 81.05000305175781,
+      "chg1d": -0.5643467947698542,
+      "chg5d": 4.98705473537365,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^KS11": {
+      "name": "韓國綜合",
+      "group": "asia",
+      "last": 5150.48,
+      "chg1d": -0.061706751193979385,
+      "chg5d": 1.701317822962358,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^HSI": {
+      "name": "恆生指數",
+      "group": "asia",
+      "last": 22006.64,
+      "chg1d": 0.612499885032394,
+      "chg5d": -0.9932338257047165,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^TWII": {
+      "name": "台灣加權指數",
+      "group": "tw",
+      "last": 38437.38,
+      "chg1d": 0.4446350811536932,
+      "chg5d": 4.4085732439038505,
+      "date": "2026-12-18",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "_usWeighted": {
+      "name": "美股加權指標",
+      "group": "virtual",
+      "chg1d": 1.0107050018425945,
+      "last": 1.0107050018425945,
+      "date": null,
+      "src": "計算",
+      "stale": false,
+      "coverage": 1
+    }
+  },
+  "exposure": [
+    {
+      "id": "semi",
+      "label": "半導體／電子權值股",
+      "codes": [
+        "2330",
+        "2454",
+        "2303",
+        "3711",
+        "3034",
+        "2379",
+        "3443",
+        "3661",
+        "2308",
+        "2382",
+        "3231",
+        "2317"
+      ],
+      "nameRegex": "台積|聯發科|聯電|日月光|半導體|晶圓|廣達|緯創|鴻海",
+      "factors": [
+        "^SOX",
+        "TSM",
+        "NVDA",
+        "^IXIC",
+        "NQ=F",
+        "usw"
+      ]
+    },
+    {
+      "id": "nasdaq",
+      "label": "追蹤那斯達克／美股科技的 ETF",
+      "nameRegex": "那斯達克|納斯達克|NASDAQ|美國科技|科技",
+      "factors": [
+        "^IXIC",
+        "NQ=F",
+        "nvda",
+        "usw"
+      ]
+    },
+    {
+      "id": "sp500",
+      "label": "追蹤 S&P 500／美股大盤的 ETF",
+      "nameRegex": "標普|S&P|美國500|美國大型|美股",
+      "factors": [
+        "^GSPC",
+        "ES=F",
+        "usw"
+      ]
+    },
+    {
+      "id": "soxetf",
+      "label": "費城半導體相關 ETF",
+      "nameRegex": "費城半導體|費半",
+      "factors": [
+        "^SOX",
+        "TSM",
+        "NVDA"
+      ]
+    },
+    {
+      "id": "twbroad",
+      "label": "台股大盤型 ETF",
+      "codes": [
+        "0050",
+        "0056",
+        "006208",
+        "00878",
+        "00919",
+        "00929"
+      ],
+      "nameRegex": "台灣50|台灣加權|高股息|台灣領袖",
+      "factors": [
+        "^TWII",
+        "^SOX",
+        "usw",
+        "twd"
+      ]
+    },
+    {
+      "id": "default",
+      "label": "一般台股",
+      "default": true,
+      "factors": [
+        "^TWII",
+        "usw",
+        "twd"
+      ]
+    }
+  ],
+  "lastOkAt": "2026-12-19T01:02:03.754Z",
+  "staleAfterMinutes": 120,
+  "links": [
+    {
+      "label": "CNBC 市場",
+      "url": "https://www.cnbc.com/markets/"
+    },
+    {
+      "label": "Yahoo 財經",
+      "url": "https://finance.yahoo.com/"
+    },
+    {
+      "label": "台灣證券交易所",
+      "url": "https://www.twse.com.tw/zh/"
+    }
+  ],
+  "disclaimer": "預警依規則與歷史相關性推估，不保證準確，僅供參考，非投資建議。"
+}
