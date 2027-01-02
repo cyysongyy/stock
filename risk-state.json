@@ -1,0 +1,430 @@
+{
+  "version": 1,
+  "generatedAt": "2027-01-02T01:42:30.148Z",
+  "asOf": "2027-01-02T01:42:30.148Z",
+  "status": "degraded",
+  "expectedUSClose": "2027-01-01",
+  "score": 20,
+  "level": {
+    "id": "normal",
+    "label": "正常",
+    "rank": 0
+  },
+  "thresholds": [
+    {
+      "id": "watch",
+      "label": "注意",
+      "minScore": 25
+    },
+    {
+      "id": "warn",
+      "label": "警戒",
+      "minScore": 50
+    },
+    {
+      "id": "danger",
+      "label": "危險",
+      "minScore": 75
+    }
+  ],
+  "triggered": [
+    {
+      "id": "es_fut",
+      "label": "S&P 500 期貨走低",
+      "symbol": "ES=F",
+      "name": "S&P 500 期貨",
+      "metric": "chg1d",
+      "op": "<=",
+      "value": -1.03,
+      "tier": -1,
+      "points": 15,
+      "why": "美股盤前盤後的即時風向",
+      "link": "https://finance.yahoo.com/quote/ES%3DF"
+    },
+    {
+      "id": "oil",
+      "label": "油價急漲",
+      "symbol": "CL=F",
+      "name": "原油期貨",
+      "metric": "chg1d",
+      "op": ">=",
+      "value": 5.91,
+      "tier": 5,
+      "points": 5,
+      "why": "通膨與成本壓力",
+      "link": "https://finance.yahoo.com/quote/CL%3DF"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "sox",
+      "symbol": "^SOX",
+      "reason": "資料過舊或不足"
+    },
+    {
+      "id": "ixic",
+      "symbol": "^IXIC",
+      "reason": "資料過舊或不足"
+    },
+    {
+      "id": "gspc",
+      "symbol": "^GSPC",
+      "reason": "資料過舊或不足"
+    },
+    {
+      "id": "dji",
+      "symbol": "^DJI",
+      "reason": "資料過舊或不足"
+    },
+    {
+      "id": "usw",
+      "symbol": "_usWeighted",
+      "reason": "資料過舊或不足"
+    },
+    {
+      "id": "nvda",
+      "symbol": "NVDA",
+      "reason": "資料過舊或不足"
+    },
+    {
+      "id": "tsm",
+      "symbol": "TSM",
+      "reason": "資料過舊或不足"
+    },
+    {
+      "id": "vix_lv",
+      "symbol": "^VIX",
+      "reason": "資料過舊或不足"
+    },
+    {
+      "id": "vix_jump",
+      "symbol": "^VIX",
+      "reason": "資料過舊或不足"
+    }
+  ],
+  "coverage": 0.56,
+  "taiex": null,
+  "factors": {
+    "^DJI": {
+      "name": "道瓊",
+      "group": "us",
+      "last": 49520.78125,
+      "chg1d": -0.8841238231508421,
+      "chg5d": -1.1688705938153248,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": true,
+      "diag": [
+        "Yahoo：資料只到 2026-12-31，落後應有的 2027-01-01",
+        "Stooq → HTTP 403",
+        "CNBC：資料只到 2026-12-31，落後應有的 2027-01-01"
+      ]
+    },
+    "^GSPC": {
+      "name": "S&P 500",
+      "group": "us",
+      "last": 7265.60986328125,
+      "chg1d": -0.8979147159510533,
+      "chg5d": -1.529186101953902,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": true,
+      "diag": [
+        "Yahoo：資料只到 2026-12-31，落後應有的 2027-01-01",
+        "Stooq → HTTP 403",
+        "CNBC：資料只到 2026-12-31，落後應有的 2027-01-01"
+      ]
+    },
+    "^IXIC": {
+      "name": "那斯達克",
+      "group": "us",
+      "last": 24493.169921875,
+      "chg1d": -0.9569434295702589,
+      "chg5d": -2.1406842136312716,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": true,
+      "diag": [
+        "Yahoo：資料只到 2026-12-31，落後應有的 2027-01-01",
+        "Stooq → HTTP 403",
+        "CNBC：資料只到 2026-12-31，落後應有的 2027-01-01"
+      ]
+    },
+    "^SOX": {
+      "name": "費城半導體",
+      "group": "us",
+      "last": 9339.919921875,
+      "chg1d": -1.5954494748610524,
+      "chg5d": -4.997824622884967,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": true,
+      "diag": [
+        "Yahoo：資料只到 2026-12-31，落後應有的 2027-01-01",
+        "Stooq → HTTP 403",
+        "CNBC → 欄位缺漏"
+      ]
+    },
+    "^TNX": {
+      "name": "美國 10 年債殖利率",
+      "group": "macro",
+      "last": 5.199999809265137,
+      "chg1d": 2.8480927599127845,
+      "chg5d": 3.4208419950533355,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "NVDA": {
+      "name": "輝達",
+      "group": "us",
+      "last": 134.85000610351562,
+      "chg1d": -1.3316690493987533,
+      "chg5d": -4.232647935810139,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": true,
+      "diag": [
+        "Yahoo：資料只到 2026-12-31，落後應有的 2027-01-01",
+        "Stooq → 已略過（本輪連續被 403 封鎖）",
+        "CNBC：資料只到 2026-12-31，落後應有的 2027-01-01"
+      ]
+    },
+    "DX-Y.NYB": {
+      "name": "美元指數",
+      "group": "macro",
+      "last": 107.44000244140625,
+      "chg1d": 0.41121723495911217,
+      "chg5d": 1.0059224096979738,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "TSM": {
+      "name": "台積電 ADR",
+      "group": "us",
+      "last": 339.0899963378906,
+      "chg1d": -0.6708092191011537,
+      "chg5d": -3.0756065679305054,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": true,
+      "diag": [
+        "Yahoo：資料只到 2026-12-31，落後應有的 2027-01-01",
+        "Stooq → 已略過（本輪連續被 403 封鎖）",
+        "CNBC：資料只到 2026-12-31，落後應有的 2027-01-01"
+      ]
+    },
+    "TWD=X": {
+      "name": "美元/台幣",
+      "group": "macro",
+      "last": 33.114,
+      "chg1d": 0.3272116569823633,
+      "chg5d": 0.10913651474834224,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "CL=F": {
+      "name": "原油期貨",
+      "group": "macro",
+      "last": 80.87000274658203,
+      "chg1d": 5.906236380541727,
+      "chg5d": -0.5166664586235573,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "ES=F": {
+      "name": "S&P 500 期貨",
+      "group": "macro",
+      "last": 7315.5,
+      "chg1d": -1.0282080768450248,
+      "chg5d": -1.6932070147147753,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "NQ=F": {
+      "name": "那斯達克期貨",
+      "group": "macro",
+      "last": 27493.25,
+      "chg1d": -1.1718504273120232,
+      "chg5d": -2.3070089721950784,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^N225": {
+      "name": "日經 225",
+      "group": "asia",
+      "last": 61060.4609375,
+      "chg1d": 0.5014373947141242,
+      "chg5d": 1.4350172874220726,
+      "date": "2026-12-30",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^KS11": {
+      "name": "韓國綜合",
+      "group": "asia",
+      "last": 5177.7998046875,
+      "chg1d": -1.1575991592350157,
+      "chg5d": 0.08485019174821976,
+      "date": "2026-12-30",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^HSI": {
+      "name": "恆生指數",
+      "group": "asia",
+      "last": 22773.48046875,
+      "chg1d": 0.21858095398454486,
+      "chg5d": 0.7966464344723189,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^TWII": {
+      "name": "台灣加權指數",
+      "group": "tw",
+      "last": 38835.26953125,
+      "chg1d": -0.6158285860464103,
+      "chg5d": 4.196654812722104,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": false
+    },
+    "^VIX": {
+      "name": "VIX 恐慌指數",
+      "group": "us",
+      "last": 17.690000534057617,
+      "chg1d": 5.172418876446897,
+      "chg5d": 12.818878761235474,
+      "date": "2026-12-31",
+      "src": "Yahoo",
+      "stale": true,
+      "diag": [
+        "Yahoo：資料只到 2026-12-31，落後應有的 2027-01-01",
+        "Stooq → 已略過（本輪連續被 403 封鎖）",
+        "CNBC → 欄位缺漏"
+      ]
+    },
+    "_usWeighted": {
+      "name": "美股加權指標",
+      "group": "virtual",
+      "chg1d": null,
+      "last": null,
+      "date": null,
+      "src": "計算",
+      "stale": true,
+      "coverage": 0
+    }
+  },
+  "exposure": [
+    {
+      "id": "semi",
+      "label": "半導體／電子權值股",
+      "codes": [
+        "2330",
+        "2454",
+        "2303",
+        "3711",
+        "3034",
+        "2379",
+        "3443",
+        "3661",
+        "2308",
+        "2382",
+        "3231",
+        "2317"
+      ],
+      "nameRegex": "台積|聯發科|聯電|日月光|半導體|晶圓|廣達|緯創|鴻海",
+      "factors": [
+        "^SOX",
+        "TSM",
+        "NVDA",
+        "^IXIC",
+        "NQ=F",
+        "usw"
+      ]
+    },
+    {
+      "id": "nasdaq",
+      "label": "追蹤那斯達克／美股科技的 ETF",
+      "nameRegex": "那斯達克|納斯達克|NASDAQ|美國科技|科技",
+      "factors": [
+        "^IXIC",
+        "NQ=F",
+        "nvda",
+        "usw"
+      ]
+    },
+    {
+      "id": "sp500",
+      "label": "追蹤 S&P 500／美股大盤的 ETF",
+      "nameRegex": "標普|S&P|美國500|美國大型|美股",
+      "factors": [
+        "^GSPC",
+        "ES=F",
+        "usw"
+      ]
+    },
+    {
+      "id": "soxetf",
+      "label": "費城半導體相關 ETF",
+      "nameRegex": "費城半導體|費半",
+      "factors": [
+        "^SOX",
+        "TSM",
+        "NVDA"
+      ]
+    },
+    {
+      "id": "twbroad",
+      "label": "台股大盤型 ETF",
+      "codes": [
+        "0050",
+        "0056",
+        "006208",
+        "00878",
+        "00919",
+        "00929"
+      ],
+      "nameRegex": "台灣50|台灣加權|高股息|台灣領袖",
+      "factors": [
+        "^TWII",
+        "^SOX",
+        "usw",
+        "twd"
+      ]
+    },
+    {
+      "id": "default",
+      "label": "一般台股",
+      "default": true,
+      "factors": [
+        "^TWII",
+        "usw",
+        "twd"
+      ]
+    }
+  ],
+  "lastOkAt": "2027-01-01T20:40:48.004Z",
+  "staleAfterMinutes": 120,
+  "links": [
+    {
+      "label": "CNBC 市場",
+      "url": "https://www.cnbc.com/markets/"
+    },
+    {
+      "label": "Yahoo 財經",
+      "url": "https://finance.yahoo.com/"
+    },
+    {
+      "label": "台灣證券交易所",
+      "url": "https://www.twse.com.tw/zh/"
+    }
+  ],
+  "disclaimer": "預警依規則與歷史相關性推估，不保證準確，僅供參考，非投資建議。"
+}
